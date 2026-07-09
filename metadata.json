@@ -1,0 +1,6 @@
+{
+  "name": "Voice Controlled Cat Game",
+  "description": "An interactive game where you control a cat's movement and jumping by making sounds or talking into your microphone.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
